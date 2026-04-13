@@ -1,0 +1,56 @@
+{
+  "entities": {
+    "portfolio": {
+      "title": "Portfolio Item",
+      "description": "A project in the company's portfolio",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "imageUrl": { "type": "string" },
+        "category": { "type": "string" }
+      },
+      "required": ["id", "title", "imageUrl", "category"]
+    },
+    "services": {
+      "title": "Service",
+      "description": "A service offered by the company",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "icon": { "type": "string" }
+      },
+      "required": ["id", "title", "description", "icon"]
+    },
+    "testimonials": {
+      "title": "Testimonial",
+      "description": "A customer review",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "role": { "type": "string" },
+        "content": { "type": "string" }
+      },
+      "required": ["id", "name", "role", "content"]
+    },
+    "settings": {
+      "title": "App Settings",
+      "description": "General application settings and data",
+      "type": "object",
+      "properties": {
+        "portfolio": { "type": "array", "items": { "$ref": "portfolio" } },
+        "services": { "type": "array", "items": { "$ref": "services" } },
+        "testimonials": { "type": "array", "items": { "$ref": "testimonials" } }
+      }
+    }
+  },
+  "firestore": {
+    "/settings/data": {
+      "schema": "settings",
+      "description": "The main data store for the application"
+    }
+  }
+}

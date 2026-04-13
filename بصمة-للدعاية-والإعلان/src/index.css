@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Tajawal:wght@200..900&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+    --font-heading: 'Cairo', sans-serif;
+    --font-sans: 'Tajawal', sans-serif;
+    
+    --color-primary: #001f3f;
+    --color-primary-foreground: #ffffff;
+    
+    --color-accent: #0074D9;
+    --color-accent-foreground: #ffffff;
+    
+    --color-background: #ffffff;
+    --color-foreground: #1a1a1a;
+    
+    --color-muted: #f1f5f9;
+    --color-muted-foreground: #64748b;
+    
+    --color-secondary: #f8fafc;
+    --color-secondary-foreground: #001f3f;
+
+    --color-border: #e2e8f0;
+    --color-input: #e2e8f0;
+    --color-ring: #0074D9;
+
+    --radius-sm: calc(var(--radius) * 0.6);
+    --radius-md: calc(var(--radius) * 0.8);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) * 1.4);
+    --radius-2xl: calc(var(--radius) * 1.8);
+    --radius-3xl: calc(var(--radius) * 2.2);
+    --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+    --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+    }
+  body {
+    @apply bg-background text-foreground;
+    direction: rtl;
+    }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+    }
+  html {
+    @apply font-sans;
+    }
+}

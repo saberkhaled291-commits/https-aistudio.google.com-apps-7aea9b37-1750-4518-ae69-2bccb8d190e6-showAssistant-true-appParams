@@ -1,0 +1,21 @@
+{
+  "portfolio": [
+    { "id": "1", "title": "هوية بصرية لشركة تقنية", "imageUrl": "https://ais-dev-tpmfo3khya3igfbn7xxu3b-237502929293.europe-west3.run.app/8617a56f-f8d4-4f78-8d03-b7743dfc556b", "category": "شعارات" },
+    { "id": "2", "title": "تصميم بوستات رمضان", "imageUrl": "https://picsum.photos/seed/ramadan/500/500", "category": "سوشيال ميديا" },
+    { "id": "3", "title": "تغليف منتجات غذائية", "imageUrl": "https://picsum.photos/seed/food/500/500", "category": "تغليف" },
+    { "id": "4", "title": "بروفايل شركة عقارية", "imageUrl": "https://picsum.photos/seed/realestate/500/500", "category": "مطبوعات" },
+    { "id": "5", "title": "إعلان تطبيق جوال", "imageUrl": "https://picsum.photos/seed/app/500/500", "category": "سوشيال ميديا" },
+    { "id": "6", "title": "شعار مطعم فاخر", "imageUrl": "https://picsum.photos/seed/restaurant/500/500", "category": "شعارات" }
+  ],
+  "services": [
+    { "id": "1", "title": "تصميم بوستات سوشيال ميديا", "description": "تصاميم جذابة تزيد من تفاعل جمهورك على جميع المنصات.", "icon": "Layout" },
+    { "id": "2", "title": "تصميم شعارات وهويات", "description": "نبني لك هوية بصرية فريدة تعبر عن قيم مشروعك.", "icon": "Palette" },
+    { "id": "3", "title": "إعلانات رقمية", "description": "حملات إعلانية مدروسة تحقق لك أفضل النتائج.", "icon": "Megaphone" },
+    { "id": "4", "title": "إدارة حسابات", "description": "ندير تواجدك الرقمي باحترافية ونمو مستمر.", "icon": "Users" }
+  ],
+  "testimonials": [
+    { "id": "1", "name": "أحمد العتيبي", "role": "مدير تسويق", "content": "تعامل راقي جداً وإبداع في التصميم. بصمة فعلاً تركت بصمة في هويتنا البصرية.", "avatarUrl": "https://i.pravatar.cc/150?u=ahmed" },
+    { "id": "2", "name": "سارة القحطاني", "role": "رائدة أعمال", "content": "سرعة في التنفيذ وفهم عميق للمتطلبات. أنصح بالتعامل معهم بشدة.", "avatarUrl": "https://i.pravatar.cc/150?u=sara" },
+    { "id": "3", "name": "محمد خالد", "role": "صاحب مطعم", "content": "تصاميم السوشيال ميديا زادت من تفاعل العملاء بشكل ملحوظ. شكراً لفريق بصمة.", "avatarUrl": "https://i.pravatar.cc/150?u=mohammed" }
+  ]
+}
